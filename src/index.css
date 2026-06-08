@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 23% 95%;
+    --foreground: 0 0% 10%;
+    --card: 40 23% 95%;
+    --card-foreground: 0 0% 10%;
+    --popover: 40 23% 95%;
+    --popover-foreground: 0 0% 10%;
+    --primary: 0 0% 5%;
+    --primary-foreground: 40 23% 95%;
+    --secondary: 30 25% 87%;
+    --secondary-foreground: 0 0% 10%;
+    --muted: 30 25% 87%;
+    --muted-foreground: 120 5% 73%;
+    --accent: 28 36% 63%;
+    --accent-foreground: 0 0% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 0 0% 10%;
+    --radius: 0;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    color: #1A1A1A;
+    background-color: #F8F5F0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+  }
+}
+
+@layer components {
+  .label-style {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: clamp(0.625rem, 0.65vw, 0.75rem);
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    line-height: 1;
+  }
+
+  .section-padding {
+    padding-top: clamp(80px, 10vw, 160px);
+    padding-bottom: clamp(80px, 10vw, 160px);
+  }
+
+  .page-padding {
+    padding-left: clamp(20px, 4vw, 80px);
+    padding-right: clamp(20px, 4vw, 80px);
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
